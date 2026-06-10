@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lexio Reader — английский через чтение и аудирование</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400&family=Newsreader:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5efe2; --ink:#1a1610; --paper:#fffdf7; --accent:#c8431f;
+  --accent2:#1f5c4d; --gold:#b08a3c; --line:#d8cdb8; --muted:#8a7d68;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Newsreader',Georgia,serif; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:780px; margin:0 auto; padding:0 22px}
+
+/* шапка */
+header{border-bottom:3px double var(--ink); padding:34px 0 22px; text-align:center}
+.logo{font-family:'Fraunces',serif; font-weight:900; font-size:60px; letter-spacing:-.02em; line-height:1}
+.logo .dot{color:var(--accent)}
+.tagline{font-family:'Space Mono',monospace; font-size:12px; text-transform:uppercase; letter-spacing:.28em; color:var(--muted); margin-top:10px}
+.subbar{display:flex; justify-content:center; gap:26px; margin-top:16px; font-family:'Space Mono',monospace; font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted)}
+
+/* герой */
+.hero{text-align:center; padding:46px 0 30px}
+.hero h1{font-family:'Fraunces',serif; font-weight:600; font-size:34px; line-height:1.25; margin:0 0 16px}
+.hero p{font-size:19px; color:#3a3225; max-width:580px; margin:0 auto 30px}
+
+.cta{
+  display:inline-flex; align-items:center; gap:12px;
+  font-family:'Space Mono',monospace; font-weight:700; font-size:17px;
+  background:var(--accent); color:#fff; text-decoration:none;
+  padding:18px 38px; border-radius:10px; border:none; cursor:pointer;
+  transition:transform .15s, box-shadow .15s; box-shadow:4px 4px 0 var(--ink);
+}
+.cta:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
+.cta:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+.cta .big{font-size:22px}
+.cta-note{font-family:'Space Mono',monospace; font-size:11px; color:var(--muted); margin-top:14px; letter-spacing:.04em}
+
+/* как открыть */
+.how{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:26px 28px; margin:14px 0 40px}
+.how h2{font-family:'Fraunces',serif; font-size:22px; margin:0 0 14px}
+.how ol{margin:0; padding-left:22px}
+.how li{margin:8px 0; font-size:16px}
+
+/* возможности */
+.features{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:0 0 44px}
+.feat{background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:20px}
+.feat .ico{font-size:30px}
+.feat h3{font-family:'Fraunces',serif; font-size:19px; margin:10px 0 6px}
+.feat p{font-size:14px; color:var(--muted); margin:0}
+
+/* подвал */
+footer{border-top:1px solid var(--line); padding:26px 0 50px; text-align:center; font-family:'Space Mono',monospace; font-size:11px; color:var(--muted); letter-spacing:.06em; line-height:1.9}
+footer .note{max-width:560px; margin:0 auto 14px; text-transform:none; letter-spacing:0; font-size:12px}
+
+@media(max-width:600px){
+  .logo{font-size:44px}
+  .hero h1{font-size:26px}
+  .features{grid-template-columns:1fr}
+  .subbar{gap:14px; flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">Lexio<span class="dot">.</span></div>
+    <div class="tagline">Read · Listen · Learn</div>
+    <div class="subbar">
+      <span>EST. 2026</span>
+      <span>A0 → C2</span>
+      <span>Подготовка к ОГЭ</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Учи английский через чтение,<br>аудирование и экзамены</h1>
+    <p>Тексты семи уровней с переводом по клику, аудио-диктанты, понимание на слух и тренировочные варианты в формате ОГЭ — всё в одном приложении, прямо в браузере.</p>
+
+    <button class="cta" onclick="downloadApp()">
+      <span class="big">↓</span> Скачать Lexio Reader
+    </button>
+    <div class="cta-note">HTML-файл · открывается в браузере · лучше всего в Chrome</div>
+  </section>
+
+  <section class="how">
+    <h2>Как пользоваться</h2>
+    <ol>
+      <li>Нажми кнопку <b>«Скачать Lexio Reader»</b> — сохранится один HTML-файл.</li>
+      <li>Открой скачанный файл двойным щелчком — он запустится в браузере.</li>
+      <li>Для озвучки и подсветки слов лучше всего подходит <b>Google Chrome</b>.</li>
+    </ol>
+  </section>
+
+  <section class="features">
+    <div class="feat">
+      <div class="ico">📖</div>
+      <h3>Чтение</h3>
+      <p>Тексты A0–C2. Клик по слову — перевод и произношение. Озвучка с подсветкой читаемого слова.</p>
+    </div>
+    <div class="feat">
+      <div class="ico">🎧</div>
+      <h3>Понимание на слух</h3>
+      <p>Слушай и проверяй себя тестами, или тренируй аудио-диктант — по 50 предложений на уровень.</p>
+    </div>
+    <div class="feat">
+      <div class="ico">🎓</div>
+      <h3>Подготовка к ОГЭ</h3>
+      <p>Тренировочные варианты в формате экзамена с таймером, автопроверкой и разбором ошибок.</p>
+    </div>
+    <div class="feat">
+      <div class="ico">📝</div>
+      <h3>Разбор ошибок</h3>
+      <p>Прорабатывай ошибки на слух как диктант и пробуй ответить заново, прежде чем смотреть ответ.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="note">Тренировочные материалы по ОГЭ — оригинальные тексты в формате экзамена, а не официальные варианты ФИПИ. Аудио озвучивается синтезатором речи браузера.</div>
+    LEXIO READER · MADE FOR LEARNERS
+  </footer>
+
+</div>
+
+<script>
+// Имя файла приложения, лежащего рядом с этой страницей
+var APP_FILE = "lexio-reader.html";
+
+function downloadApp(){
+  // создаём временную ссылку и кликаем по ней — браузер скачает файл
+  var a = document.createElement('a');
+  a.href = APP_FILE;
+  a.download = "lexio-reader.html";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+</script>
+</body>
+</html>
